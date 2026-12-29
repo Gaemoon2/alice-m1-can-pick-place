@@ -1,0 +1,10 @@
+{
+ "source": "fit_base_multi.py: ep10-25 첫 프레임 박스 실루엣 피팅 평균",
+ "corner_xy_m": [
+  0.1724,
+  0.0785
+ ],
+ "yaw_deg": 91.851,
+ "base_dx_m": -0.2276,
+ "base_dy_m": 0.1185
+}

@@ -1,0 +1,132 @@
+{
+ "_note": "단위 m, rad. 원점 = 나무 테이블 상판 앞쪽 왼쪽 모서리, +x 오른쪽, +y 테이블 안쪽, +z 위, z=0 상판 윗면. 브리프 실측값(cm)을 m로 옮김.",
+ "floor_z": -0.736,
+ "table": {
+  "size_x": 1.2,
+  "size_y": 0.602,
+  "top_thickness": 0.025,
+  "leg_size": 0.04,
+  "leg_inset_x": 0.04,
+  "leg_inset_y": 0.03
+ },
+ "box": {
+  "corner_xy": [
+   0.262,
+   0.124
+  ],
+  "_corner_note": "2026-12-04 사용자 확인: 브리프 (26.2, 24)의 24 는 로봇에서 먼 테이블 모서리에서 박스 먼 쪽 변까지 거리. → 박스 y = 60.2-24-23.8 = 12.4 ~ 36.2 cm. 옛 녹화 영상(ep4·10·16) 첫 프레임 윤곽과 일치 확인. x 26.2 는 테이블 왼쪽 모서리 기준.",
+  "outer_x": 0.38,
+  "outer_y": 0.238,
+  "height": 0.105,
+  "inner_x": 0.34,
+  "inner_y": 0.196,
+  "divider": 0.01,
+  "slot_x": [
+   0.11,
+   0.1,
+   0.11
+  ],
+  "slot_y": 0.093,
+  "mass": 0.87
+ },
+ "can": {
+  "height": 0.167,
+  "body_d": 0.07,
+  "top_d": 0.055,
+  "mass": 0.0158
+ },
+ "robot": {
+  "urdf": "robot/alice_m1_both_crgp_v1.urdf",
+  "corner_xy": [
+   0.187,
+   -0.04
+  ],
+  "yaw_deg": 90.0,
+  "_corner_note": "2026-12-04 현장 실측: 베이스 앞면 = 테이블 앞 모서리에서 로봇 쪽 4 cm (y=-0.04), 오른쪽 옆면 = 테이블 오른쪽 모서리에서 40 cm (x=0.80), 폭 61.3 cm → 왼쪽(+y_base) 앞 모서리 (0.187, -0.04), yaw 90° 확인. 브리프 (40, -4)의 40 은 오른쪽 모서리 기준이었던 것으로 판단. 실측 길이 70 cm (URDF 67.5) — 앞면 기준이라 길이 차이는 뒤쪽으로 봄(미확인).",
+  "_base_extent": "base_link collision: 둥근 사각형 x[-0.501, 0.174], y[-0.3075, 0.3075]; 바퀴 반지름 0.11894 → base_link 원점 높이 = 바닥 + 0.11894",
+  "base_front_x": 0.173966,
+  "base_back_x": -0.501034,
+  "base_half_y": 0.3075,
+  "base_link_height": 0.11894,
+  "base_joint_z": -0.127,
+  "initial_pose_rad": {
+   "waist_upper_pitch": -0.8725,
+   "waist_lower_pitch": -0.8727,
+   "head_p": 0.698,
+   "head_y": 0.0017,
+   "waist_y": 0.0234,
+   "l_sh_p": 0.1215,
+   "l_sh_r": 0.3126,
+   "l_sh_y": -0.15,
+   "l_el_p": -1.3962,
+   "l_wr_y": -0.4461,
+   "l_wr_p": -0.6109,
+   "l_wr_r": 0.1309,
+   "r_sh_p": 0.1049,
+   "r_sh_r": -0.3126,
+   "r_sh_y": 0.1464,
+   "r_el_p": -1.3963,
+   "r_wr_y": -0.275,
+   "r_wr_p": -0.4445,
+   "r_wr_r": -0.1299,
+   "r_new_input_bevel_joint": -0.689
+  },
+  "initial_pose_source": "raw episode_000024 frame 0 (lerobot_can_box_waist_head_20261127); r_new_input_bevel_joint(옛 v2의 r_new_left_crank_joint)은 기존값 유지(원본 r_gripper는 0으로 기록돼 있음)",
+  "initial_pose_1204_rad": {
+   "l_sh_p": 0.1744,
+   "l_sh_r": 0.0,
+   "l_sh_y": 0.0,
+   "l_el_p": -1.3961,
+   "l_wr_y": 0.0002,
+   "l_wr_p": -0.1744,
+   "l_wr_r": 0.0,
+   "r_sh_p": 0.3298,
+   "r_sh_r": -0.3126,
+   "r_sh_y": 0.1396,
+   "r_el_p": -1.3961,
+   "r_wr_y": -0.2712,
+   "r_wr_p": -0.4312,
+   "r_wr_r": -0.1309,
+   "waist_y": -0.0479,
+   "waist_upper_pitch": -0.9599,
+   "waist_lower_pitch": -0.9599,
+   "head_p": 0.6632,
+   "head_y": 0.0
+  },
+  "initial_r_gripper_1204": 0.6947,
+  "initial_pose_1204_source": "pickplace_1204_real_trim ep2~23(학습 22개) 첫 프레임 observation.state 중앙값 (2026-12-08). head_p 38°는 녹화 설정값(state에 없음), head_y 0. 그리퍼는 initial_r_gripper_1204(1204 규약 0.695=열림). 왼 그리퍼도 CRGP_v1(2026-12-08) → initial_l_gripper_1204 0.695(열림)",
+  "initial_l_gripper_1204": 0.6948
+ },
+ "camera": {
+  "link": "zed_left_camera_optical_frame",
+  "width": 640,
+  "height": 360,
+  "fx": 268.99,
+  "fy": 268.99,
+  "cx": 315.92,
+  "cy": 170.71,
+  "_source": "/aeirobot/vslam_left_camera_info 1280x720 fx=fy=537.98 cx=631.84 cy=341.42 D=0 (정렬 영상)을 1/2 축소"
+ },
+ "reference_episode": 24,
+ "conveyor": {
+  "usd": "assets/conveyor/conveyor.usda",
+  "pos": [
+   -0.06,
+   0.3,
+   -0.015
+  ],
+  "yaw_deg": 0.0,
+  "_note": "tools/build_conveyor_usd.py 생성. 로컬 원점 = 첫 롤러 축 x,y + 롤러 윗면 z"
+ },
+ "scene_objects_only": true,
+ "can_look": {
+  "_doc": "2026-12-10 사용자: 시뮬 캔을 실물 테스트 영상처럼 유광으로. can_look_test.py 비교에서 r08 이 YOLOE 후보 4개·실물과 같은 캔 선택. 이전 값 color 0.80/0.81/0.83, rough 0.32, metal 0.85",
+  "color": [
+   0.92,
+   0.93,
+   0.94
+  ],
+  "rough": 0.08,
+  "metal": 1.0
+ }
+}

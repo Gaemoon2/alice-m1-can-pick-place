@@ -1,0 +1,30 @@
+{
+ "source": "tools/fit_base_1204.py: pickplace_1204_test ep0·ep1 첫 프레임 박스 실루엣 피팅 평균 (2026-12-08, IoU 0.91). 학습 ep2~15도 1~2 cm·1~2° 안에서 같음(ep16~23은 흩어짐). head_p 38°·head_y 0 가정 — 실측 대비 (−3.4, −3.6) cm, +3.9°",
+ "corner_xy_m": [
+  0.154,
+  -0.076
+ ],
+ "yaw_deg": 93.91,
+ "per_episode": [
+  {
+   "set": "test",
+   "episode": 0,
+   "corner_cm": [
+    15.0,
+    -7.4
+   ],
+   "yaw_deg": 93.24,
+   "iou": 0.9128
+  },
+  {
+   "set": "test",
+   "episode": 1,
+   "corner_cm": [
+    15.7,
+    -7.7
+   ],
+   "yaw_deg": 94.58,
+   "iou": 0.9066
+  }
+ ]
+}

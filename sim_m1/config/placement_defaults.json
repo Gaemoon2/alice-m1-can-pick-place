@@ -1,0 +1,31 @@
+{
+ "n_normal": 4,
+ "n_crushed": 2,
+ "n_standing": 4,
+ "standing_normal_first": true,
+ "min_clearance": 0.0521,
+ "table_margin": 0.03,
+ "box_margin": 0.05,
+ "workspace_case": "waist_y_pm45",
+ "region_xy": [
+  0.697,
+  1.066,
+  0.021,
+  0.373
+ ],
+ "lying_yaw_range_deg": [
+  70.0,
+  110.0
+ ],
+ "lying_min_y": 0.2,
+ "max_tries": 2000,
+ "restarts": 50,
+ "seed": null,
+ "_derived": {
+  "gripper_max_gap_m": 0.1121,
+  "jaw_thickness_m": 0.021,
+  "min_clearance_formula": "(gripper_max_gap - can_d)/2 + jaw_thickness + 0.01",
+  "standing_can_center_distance_min_m": 0.1221,
+  "region_xy_source": "2026-12-04: 시연 48회 집기 TCP(FK, 실측 베이스) x 0.727–1.036, y 0.051–0.343 m + 여유 3 cm (tools/demo_can_positions.py)"
+ }
+}
