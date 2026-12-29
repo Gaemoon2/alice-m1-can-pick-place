@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+runs/
+results/
+third_party/
+*.ckpt
+*.pt
+*.onnx
+*.engine
+*.npz
+*.bak*
