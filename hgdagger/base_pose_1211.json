@@ -1,0 +1,20 @@
+{
+ "source": "policy: data/pickplace_1204_real_v2_invgrip (box invgrip 학습 데이터) 38 ep 첫 프레임 observation.state 중앙값 (12/4 실기 live AUTO 진입 자세와 0.3–1.1° 차). torso: hg_dagger_brief_v2.md 12/4 결정 (머리 38°, 허리 pitch −55°; 데이터 허리 pitch 중앙값 −55.0)",
+ "policy_deg": {
+  "r_sh_p": 19.1,
+  "r_sh_r": -17.9,
+  "r_sh_y": 7.8,
+  "r_el_p": -80.0,
+  "r_wr_y": -15.2,
+  "r_wr_p": -25.8,
+  "r_wr_r": -7.5,
+  "waist_y": -2.8
+ },
+ "r_gripper_rad": 0.7,
+ "torso_deg": {
+  "head_p": 38.0,
+  "head_y": 0.0,
+  "waist_upper_pitch": -55.0,
+  "waist_lower_pitch": -55.0
+ }
+}

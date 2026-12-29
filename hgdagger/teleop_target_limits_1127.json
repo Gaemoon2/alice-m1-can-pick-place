@@ -1,0 +1,46 @@
+{
+ "source": {
+  "demo_action": "runs/act_real_20261202/cache/action.npy (lerobot_can_box_waist_head_20261127_grip, 17 ep; arm = IK target filtered_joint_angle)",
+  "joint_limit": "ASH alice_m1/common/joint_limit.yaml (.2/.3 same, 12/4 dump: runs/yaml_compare_20261204)"
+ },
+ "rule": "intersection of demo action min/max and joint_limit.yaml (deg->rad); r_gripper in 1127 convention",
+ "note": "real IK pins r_sh_r at -17.9 deg (S0 log 12/4) while joint_limit.yaml allows up to +15 deg: vendor IK applies its own limit, so demo range is used",
+ "joints": {
+  "r_sh_p": {
+   "lo": -1.30699,
+   "hi": 1.52283
+  },
+  "r_sh_r": {
+   "lo": -1.11106,
+   "hi": -0.31277
+  },
+  "r_sh_y": {
+   "lo": -1.39626,
+   "hi": 1.39626
+  },
+  "r_el_p": {
+   "lo": -1.39626,
+   "hi": 0.0
+  },
+  "r_wr_y": {
+   "lo": -1.39626,
+   "hi": 1.39626
+  },
+  "r_wr_p": {
+   "lo": -0.69813,
+   "hi": 0.69813
+  },
+  "r_wr_r": {
+   "lo": -0.34907,
+   "hi": 1.44858
+  },
+  "r_gripper": {
+   "lo": -0.7,
+   "hi": -0.08
+  },
+  "waist_y": {
+   "lo": -0.7854,
+   "hi": 0.46422
+  }
+ }
+}
